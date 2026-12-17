@@ -478,6 +478,10 @@ a.project{color:inherit;text-decoration:none}
 #detail.is-slides[data-tpl="tpl-wah"] .detail-head{position:absolute;z-index:5;left:0;right:0;top:3.47vw;height:auto;max-width:none;padding-left:4.51vw}
 #detail.is-slides[data-tpl="tpl-wah"] .detail-head .back{width:max(44px,5.49vw)}
 #detail.is-slides[data-tpl="tpl-wah"] .detail-shots{max-width:none}
+/* 스벅백과 (Figma 26:253): scale the whole page to the viewport, no 1440 cap */
+#detail.is-slides[data-tpl="tpl-sbux"] .detail-head{max-width:none;height:max(56px,8.96vw);padding-left:4.51vw}
+#detail.is-slides[data-tpl="tpl-sbux"] .detail-head .back{width:max(44px,5.49vw)}
+#detail.is-slides[data-tpl="tpl-sbux"] .detail-shots{max-width:none}
 #detail[data-tpl="tpl-wah"] .back img{display:none}
 #detail[data-tpl="tpl-wah"] .back .back-wah{display:block}
 #detail .back .back-wah{display:none}
@@ -1101,7 +1105,7 @@ a.project{color:inherit;text-decoration:none}
     ]},
     { key: "branding", label: "Branding", projects: [
       { date: "2025.09", name: "Design WAH!", cover: IMG.wah, images: [IMG.wah], bg: "#fff", slidesTpl: "tpl-wah" },
-      { date: "", name: { ko: "스벅백과: 우리 모두의 스타벅스 사전", en: "Sbuk-Baekgwa: Everyone’s Starbucks Dictionary" }, cover: IMG.sbux, images: [IMG.sbux] },
+      { date: "", name: { ko: "스벅백과: 우리 모두의 스타벅스 사전", en: "Sbuk-Baekgwa: Everyone’s Starbucks Dictionary" }, cover: IMG.sbux, images: [IMG.sbux], bg: "#3c705d", slidesTpl: "tpl-sbux" },
       { date: "", name: "LANTANA", cover: IMG.lantana, images: [IMG.lantana] },
       { date: "2022", name: { ko: "GDSC Sangmyung Hackathon 포스터", en: "GDSC Sangmyung Hackathon Poster" }, cover: IMG.gdsc, images: [IMG.gdsc] }
     ]},
