@@ -450,6 +450,11 @@ html[lang="en"] .sl .reel .st{column-gap:calc(12 * var(--p));font-size:calc(16 *
 #detail.is-slides[data-tpl="tpl-mj2"] .detail-head,#detail.is-slides[data-tpl="tpl-mj1"] .detail-head{position:absolute;z-index:5;left:0;right:0;top:min(3.47vw,50px);height:auto}
 .mj-stack{max-width:1440px;margin:0 auto;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .mj-stack img{display:block;width:100%;height:auto;pointer-events:none;-webkit-user-drag:none}
+/* AI pages (Figma 68:145, 68:602): full-bleed, scale with the viewport, no 1440 cap */
+#detail.is-slides[data-tpl="tpl-mj1"] .detail-head,#detail.is-slides[data-tpl="tpl-mj2"] .detail-head{top:3.47vw;max-width:none;padding-left:4.51vw}
+#detail.is-slides[data-tpl="tpl-mj1"] .detail-head .back,#detail.is-slides[data-tpl="tpl-mj2"] .detail-head .back{width:max(44px,5.49vw)}
+#detail.is-slides[data-tpl="tpl-mj1"] .detail-shots,#detail.is-slides[data-tpl="tpl-mj2"] .detail-shots{max-width:none}
+#detail.is-slides[data-tpl="tpl-mj1"] .mj-stack,#detail.is-slides[data-tpl="tpl-mj2"] .mj-stack{max-width:none}
 /* ---------- KOR / ENG ---------- */
 :root:not([data-lang="en"]) .en{display:none!important}
 :root[data-lang="en"] .ko{display:none!important}
